@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  🎓 International Business Student • 🇨🇱 Based in Chile<br>
+  🎓 International Business Engineer • 🇨🇱 Based in Chile<br>
   🧠 Curious mind | Determined learner | Always exploring<br>
   💱 Fascinated by banking, trade & global systems<br>
   🧴 Into sun care science & conscious living
